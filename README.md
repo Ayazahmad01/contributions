@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="Contribution Notes repository cover" width="100%">
+</div>
+
 Contribution: 2025-06-07 20:00
 
 Contribution: 2025-06-07 20:01
